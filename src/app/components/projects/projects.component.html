@@ -1,0 +1,26 @@
+<section class="projects-section container" style="margin-bottom: 3rem;">
+    <h2 style="font-size: 2rem; color: var(--primary-color); margin-bottom: 2rem;"><i class="pi pi-folder-open"
+            style="font-size: 1.5rem; margin-right: 0.5rem;"></i> Projects</h2>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem;">
+        <div *ngFor="let project of projectsData">
+            <p-card [header]="project.name"
+                [style]="{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column' }">
+                <ng-template pTemplate="subtitle">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; margin-bottom: 1rem;">
+                        <p-tag *ngFor="let tech of project.tags" [value]="tech" severity="info"></p-tag>
+                    </div>
+                </ng-template>
+                <p style="flex-grow: 1; color: var(--text-color); line-height: 1.5; margin-bottom: 1.5rem;">
+                    {{project.description}}
+                </p>
+                <ng-template pTemplate="footer">
+                    <a [href]="project.githubLink" target="_blank"
+                        style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border: 1px solid var(--primary-color); border-radius: 4px; color: var(--primary-color); font-weight: bold;">
+                        <i class="pi pi-github"></i> GitHub Code
+                    </a>
+                </ng-template>
+            </p-card>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,14 @@
+<section class="skills-section container" style="margin-bottom: 3rem;">
+    <h2 style="font-size: 2rem; color: var(--primary-color); margin-bottom: 2rem;"><i class="pi pi-star"
+            style="font-size: 1.5rem; margin-right: 0.5rem;"></i> Skills</h2>
+
+    <p-accordion [multiple]="true">
+        <p-accordionTab *ngFor="let category of skillsData; let first = first" [header]="category.category"
+            [selected]="first">
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 0;">
+                <p-badge *ngFor="let skill of category.skills" [value]="skill" size="large"
+                    severity="success"></p-badge>
+            </div>
+        </p-accordionTab>
+    </p-accordion>
+</section>

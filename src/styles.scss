@@ -1,0 +1,58 @@
+@import "primeicons/primeicons.css";
+
+:root {
+  --bg-color: #bdddfc;
+  --text-color: #333333;
+  --section-bg: #cfe6fd;
+  --card-bg: #ffffff;
+  --primary-color: #0b5ed7;
+
+  --surface-ground: var(--bg-color);
+  --surface-section: var(--section-bg);
+  --surface-card: var(--card-bg);
+  --text-color-primary: var(--text-color);
+}
+
+:root.dark-mode {
+  --bg-color: #2c0e37;
+  --text-color: #f0f0f0;
+  --section-bg: #3f154f;
+  --card-bg: #22082b;
+  --primary-color: #9a4cd8;
+
+  --surface-ground: var(--bg-color);
+  --surface-section: var(--section-bg);
+  --surface-card: var(--card-bg);
+  --text-color-primary: var(--text-color);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Simple utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Override PrimeNG defaults to match our custom themes where needed */
+.p-card {
+  background: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+
+.p-accordion-header-action {
+  background: var(--section-bg) !important;
+  color: var(--text-color) !important;
+}
+
+.p-accordion-content {
+  background: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}

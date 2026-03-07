@@ -1,0 +1,18 @@
+<section class="experience-section container" style="margin-bottom: 3rem;">
+    <h2 style="font-size: 2rem; color: var(--primary-color); margin-bottom: 2rem;"><i class="pi pi-briefcase"
+            style="font-size: 1.5rem; margin-right: 0.5rem;"></i> Professional Experience</h2>
+
+    <div *ngFor="let exp of experienceData; let last = last">
+        <div class="experience-item" style="margin-bottom: 1.5rem;">
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem; color: var(--text-color);">{{exp.role}}</h3>
+            <div style="color: var(--text-color-secondary); font-weight: 500; margin-bottom: 1rem;">
+                <span style="margin-right: 1rem;"><i class="pi pi-building"></i> {{exp.company}}</span>
+                <span><i class="pi pi-calendar"></i> {{exp.period}}</span>
+            </div>
+            <ul style="padding-left: 1.5rem; line-height: 1.6; color: var(--text-color);">
+                <li *ngFor="let bullet of exp.bullets" style="margin-bottom: 0.5rem;">{{bullet}}</li>
+            </ul>
+        </div>
+        <p-divider *ngIf="!last"></p-divider>
+    </div>
+</section>

@@ -1,0 +1,10 @@
+<section class="hero-section"
+    style="padding: 4rem 2rem; text-align: center; margin-bottom: 2rem; border-bottom: 1px solid var(--surface-border);">
+    <div class="container" *ngIf="heroData">
+        <h1 style="font-size: 3rem; margin-bottom: 0.5rem; color: var(--text-color);">Hi, I'm <span
+                style="color: var(--primary-color);">{{heroData.name}}</span></h1>
+        <h2 style="font-size: 2rem; font-weight: 400; color: var(--text-color-secondary); margin-bottom: 1rem;">
+            {{heroData.designation}}</h2>
+        <p style="font-size: 1.25rem; max-width: 800px; margin: 0 auto; line-height: 1.6;">{{heroData.description}}</p>
+    </div>
+</section>
